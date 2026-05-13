@@ -1,0 +1,9 @@
+(fp_lib_table
+  (lib
+    (name "RASPBERRY_PI5_FP")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/RASPBERRY_PI5.pretty")
+    (options "")
+    (descr "Raspberry Pi 5 footprints")
+  )
+)

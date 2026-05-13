@@ -1,0 +1,35 @@
+# KiCad backups/cache/history
+*-backups/
+*-backups/**
+.history/
+*.bak
+*.bak_*
+*.tmp
+*.lck
+*~
+fp-info-cache
+*-save.pro
+*.kicad_prl
+
+# Generated outputs
+dist/
+gerbers/
+gerber/
+plot/
+plots/
+fabrication/
+production/
+bom/
+*.zip
+
+# Images not used in this repo
+docs/images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
